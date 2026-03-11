@@ -1,0 +1,20 @@
+
+> backend@1.0.0 start
+> node server.js
+
+[dotenv@17.3.1] injecting env (4) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Using Local Storage DB Service.
+Swagger UI available at /api-docs
+Server running on port 5001
+Processing file: data.csv for email: garvitatwork72@gmail.com
+GEMINI_API_KEY not configured — using local fallback summary.
+Email successfully sent to garvitatwork72@gmail.com
+Record saved to local dataStore.json.
+Processing file: data.csv for email: garvitjuneja27@gmail.com
+GEMINI_API_KEY not configured — using local fallback summary.
+Email successfully sent to garvitjuneja27@gmail.com
+Record saved to local dataStore.json.
+Processing file: data.csv for email: garvitatwork72@gmail.com
+GEMINI_API_KEY not configured — using local fallback summary.
+Email successfully sent to garvitatwork72@gmail.com
+Record saved to local dataStore.json.
